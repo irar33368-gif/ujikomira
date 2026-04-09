@@ -1,0 +1,58 @@
+[
+    {
+        "username": "peminjam",
+        "alat": "Tenda Dome",
+        "tanggal": "2026-01-30",
+        "lama": "1",
+        "status": "Dikembalikan"
+    },
+    {
+        "username": "ira",
+        "alat": "Kompor Portable",
+        "tanggal": "2026-02-01",
+        "lama": "2",
+        "status": "Dikembalikan"
+    },
+    {
+        "username": "ira",
+        "alat": "Tenda Dome",
+        "tanggal": "2026-02-01",
+        "lama": "1",
+        "status": "Dikembalikan"
+    },
+    {
+        "username": "ira",
+        "alat": "Hammock",
+        "tanggal": "2026-02-27",
+        "lama": "2",
+        "status": "Dikembalikan"
+    },
+    {
+        "username": "ira",
+        "alat": "Tenda Family",
+        "tanggal": "2026-02-27",
+        "lama": "3",
+        "status": "Dikembalikan"
+    },
+    {
+        "username": "ira",
+        "alat": "Tenda Dome",
+        "tanggal": "2026-02-27",
+        "lama": "1",
+        "status": "Dikembalikan"
+    },
+    {
+        "username": "ira",
+        "alat": "Tenda Dome",
+        "tanggal": "2026-02-27",
+        "lama": "2",
+        "status": "Dikembalikan"
+    },
+    {
+        "username": "ira",
+        "alat": "Tenda Dome",
+        "tanggal": "2026-03-12",
+        "lama": "1",
+        "status": "Dikembalikan"
+    }
+]
